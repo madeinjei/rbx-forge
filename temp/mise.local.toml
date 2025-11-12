@@ -1,0 +1,27 @@
+[env]
+_.path = [ '{{config_root}}/node_modules/.bin' ]
+
+[tools]
+"ubi:UpliftGames/rojo" = "v7.5.1-uplift.syncback.rc.23"
+
+[tasks."forge:build"]
+description = "Build the Rojo project"
+run = "rbx-forge build"
+
+[tasks."forge:serve"]
+description = "Start the Rojo development server"
+run = "rbx-forge serve"
+
+[tasks."forge:compile"]
+description = "Compile TypeScript to Luau"
+run = "rbx-forge compile"
+
+[tasks."forge:open"]
+description = "Open place file in Roblox Studio"
+run = "rbx-forge open"
+
+[tasks."forge:watch"]
+description = "Watch and rebuild on file changes"
+run = "rbx-forge watch"
+
+ 

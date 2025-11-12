@@ -1,0 +1,29 @@
+[tools]
+# Unix Command Alternatives
+bat = "sharkdp/bat@0.26.0"            # replaces cat
+bottom = "ClementTsang/bottom@0.11.3"
+delta = "dandavison/delta@0.18.2"     # replaces diff
+dust = "bootandy/dust@1.2.3"
+fd = "sharkdp/fd@10.3.0"
+lsd = "lsd-rs/lsd@1.2.0"              # replaces ls
+procs = "dalance/procs@0.14.10"       # replaces ps
+rg = "burntsushi/ripgrep@15.1.0"      # replaces grep
+sd = "chmln/sd@1.0.0"                 # replaces sed
+
+asphalt = "howmanysmall/asphalt@1.3.2"
+darklua = "seaofvoices/darklua@0.17.2"
+difft = "Wilfred/difftastic@0.65.0"
+hyperfine = "sharkdp/hyperfine@1.19.0"
+luau-lsp = "johnnymorganz/luau-lsp@1.56.1"
+lunar = "corecii/lunar@0.1.0"
+lune = "lune-org/lune@0.10.4"
+lute = "luau-lang/lute@0.1.0-nightly.20251107"
+mantle = "blake-mealey/mantle@0.11.18"
+pastel = "sharkdp/pastel@0.11.0"
+rbxcloud = "sleitnick/rbxcloud@0.17.0"
+rojo = "UpliftGames/rojo@7.5.1-uplift.syncback.rc.23"
+run-in-roblox = "howmanysmall/run-in-roblox@0.4.2"
+scc = "boyter/scc@3.6.0"
+selene = "howmanysmall/selene@0.29.0"                            #"kampfkarren/selene@0.30.0" # when updated
+shitlua = "JohnnyMorganz/StyLua@2.3.0"
+testez-companion-cli = "jackTabsCode/testez-companion-cli@0.1.4"

@@ -1,0 +1,33 @@
+{
+  "name": "temp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "rbxtsc",
+    "watch": "rbxtsc -w",
+    "forge:build": "rbx-forge build",
+    "forge:compile": "rbx-forge compile",
+    "forge:open": "rbx-forge open",
+    "forge:serve": "rbx-forge serve",
+    "forge:start": "rbx-forge start",
+    "forge:watch": "rbx-forge watch",
+    "forge:stop": "rbx-forge stop",
+    "forge:typegen": "rbx-forge typegen",
+    "forge:syncback": "rbx-forge syncback"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "bun@1.1.38",
+  "devDependencies": {
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "^1.0.886",
+    "roblox-ts": "^3.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@rbxts/services": "^1.6.0",
+    "package-manager-detector": "^1.5.0"
+  }
+}

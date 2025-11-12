@@ -1,0 +1,8 @@
+{
+	"extends": "@isentinel/tsconfig/typescript",
+	"compilerOptions": {
+		"libReplacement": true,
+		"exactOptionalPropertyTypes": true
+	},
+	"exclude": ["node_modules", "dist", "out", ".vscode-test", "temp"]
+}

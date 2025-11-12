@@ -1,0 +1,29 @@
+{
+	"name": "halcyon-syncback",
+	"tree": {
+		"$className": "DataModel",
+		"Workspace": {
+			"$className": "Workspace",
+			"$properties": {
+				"AuthorityMode": {
+					"Enum": 1
+				},
+				"LuauTypeCheckMode": {
+					"Enum": 0
+				},
+				"SignalBehavior": "Deferred",
+				"UseImprovedModelLod": {
+					"Enum": 0
+				},
+				"UseNewLuauTypeSolver": {
+					"Enum": 0
+				}
+			},
+			"$path": "assets/models/workspace",
+			"Camera": {
+				"$className": "Camera",
+				"$ignoreUnknownInstances": true
+			}
+		}
+	}
+}
